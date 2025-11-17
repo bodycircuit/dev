@@ -1,0 +1,7 @@
+{
+  "name": "BodyCircuit Coach Console 2.0",
+  "description": "A private web app for coach admins to view client data, with synchronized time series charts, micronutrient analysis, and AI-powered summaries and messaging recommendations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
